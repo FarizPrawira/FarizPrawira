@@ -1,16 +1,21 @@
-## Hi there 👋
+### 👋 Hi, I'm Fariz
 
-<!--
-**FarizPrawira/FarizPrawira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer since 2017, mostly backend. Shipped across fintech, government, healthcare, and a handful of startups. Currently at **EvidenceCare** (US healthcare), previously at **Bibit** (Indonesia's largest mutual-fund platform).
 
-Here are some ideas to get you started:
+Node.js + TypeScript these days. Productively lazy, by design: if something feels repetitive, I'd rather spend the time to design it away than do it twice.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+That mindset shows up in the work I'm proudest of: leading a product migration between two sibling companies with full dual-compatibility, so the old and new systems ran side-by-side instead of forcing a hard cutover. No downtime, no frozen feature work, no big-bang weekend.
+
+### 📦 npm packages
+
+Small, zero-dependency tools I publish on the side. All fully typed, ESM + CJS, MIT.
+
+- **[suncache](https://www.npmjs.com/package/suncache)** — in-memory cache for Node with TTL, sorted sets, LRU, and stampede-safe `getOrCompute`
+- **[piiforge](https://www.npmjs.com/package/piiforge)** — declarative JSON masking with static type inference
+- **[cronsmith](https://www.npmjs.com/package/cronsmith)** — fluent cron expression builder that validates at the call site
+- **[fire-forget](https://www.npmjs.com/package/fire-forget)** — in-flight promise tracker with drain-on-SIGTERM and `AbortSignal` cancellation
+
+### 🌐 Find me
+
+- npm: [npmjs.com/~farizprawira](https://www.npmjs.com/~farizprawira)
+- LinkedIn: [linkedin.com/in/farizprawira](https://www.linkedin.com/in/farizprawira)
