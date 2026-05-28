@@ -14,6 +14,7 @@ Small, zero-dependency tools I publish on the side. All fully typed, ESM + CJS, 
 - **[piiforge](https://www.npmjs.com/package/piiforge)**: declarative JSON masking with static type inference
 - **[cronsmith](https://www.npmjs.com/package/cronsmith)**: fluent cron expression builder that validates at the call site
 - **[fire-forget](https://www.npmjs.com/package/fire-forget)**: in-flight promise tracker with drain-on-SIGTERM and `AbortSignal` cancellation
+- **[chrova](https://www.npmjs.com/package/chrova)**: transactional in-memory objects with named checkpoints and SQL-style rollback
 
 ### 🌐 Find me
 
