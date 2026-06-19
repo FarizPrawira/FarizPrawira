@@ -10,6 +10,7 @@ One of the things I'm proudest of: leading a product migration between two sibli
 
 Small, zero-dependency tools I publish on the side. All fully typed, ESM + CJS, MIT.
 
+- **[redis-packhash](https://www.npmjs.com/package/redis-packhash)**: bucketed Redis key→value store that stays in listpack encoding to cut memory several-fold
 - **[suncache](https://www.npmjs.com/package/suncache)**: in-memory cache for Node with TTL, sorted sets, LRU, and stampede-safe `getOrCompute`
 - **[piiforge](https://www.npmjs.com/package/piiforge)**: declarative JSON masking with static type inference
 - **[cronsmith](https://www.npmjs.com/package/cronsmith)**: fluent cron expression builder that validates at the call site
