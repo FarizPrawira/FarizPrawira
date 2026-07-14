@@ -16,7 +16,7 @@ Small, zero-dependency tools I publish on the side. All fully typed, ESM + CJS, 
 - **[cronsmith](https://www.npmjs.com/package/cronsmith)**: fluent cron expression builder that validates at the call site
 - **[fire-forget](https://www.npmjs.com/package/fire-forget)**: in-flight promise tracker with drain-on-SIGTERM and `AbortSignal` cancellation
 - **[chrova](https://www.npmjs.com/package/chrova)**: transactional in-memory objects with named checkpoints and SQL-style rollback
-- **[aequitas](https://www.npmjs.com/package/aequitas)**: fairly distributes weighted items into capacity-bounded bins — framework-agnostic load balancing with capacity bands and preferences
+- **[aequitas](https://www.npmjs.com/package/aequitas)**: fair load balancer that packs weighted items into capacity-bounded bins by preference
 
 ### 🌐 Find me
 
